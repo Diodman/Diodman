@@ -1,19 +1,41 @@
-![Даниил · Diodman — Python, Unity и прикладной AI](./profile-banner.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile-banner.svg">
+  <img src="./assets/hero.gif" width="100%" alt="Даниил, Diodman. Python, Unity и прикладной AI.">
+</picture>
 
-Магистрант по информационным системам. Работаю над Python-приложениями и игровыми прототипами на Unity. В магистратуре исследую, как визуализировать строительные нормативы, чтобы можно было найти требование и проверить, откуда оно взялось.
+<p align="center">
+  <a href="#python--ai">Python / AI</a> ·
+  <a href="#unity--gamedev">Unity / GameDev</a> ·
+  <a href="#стек">Стек</a> ·
+  <a href="https://t.me/Diodman">Telegram</a>
+</p>
 
-### Python · AI · Данные
+### Привет, я Даниил
 
-| Проект | Что посмотреть | Стек |
-| --- | --- | --- |
-| [Norma Workbench](https://github.com/Diodman/Norma-Workbench/blob/main/README_LOCAL.md) | Интерактивный граф строительных требований. Можно найти требование, посмотреть связанные условия и открыть исходный фрагмент. | JavaScript · JSON-LD |
-| [YoloWeb](https://github.com/Diodman/YoloWeb) | Детекция объектов в видео с камеры, RTSP или из файла. Отдельный процесс обрабатывает видео, а веб-интерфейс показывает события с отметками времени. | Python · Flask · YOLOv8 · SQLite · Docker Compose |
+Учусь в магистратуре по информационным системам. Работаю над Python-приложениями и играми на Unity. В исследовательском проекте строю интерфейс для поиска по строительным нормативам: от требования в графе можно перейти к его источнику.
 
-### Unity · C# · Игровые механики
+## Python / AI
 
-| Проект | Что посмотреть | Стек |
-| --- | --- | --- |
-| [ZomBox](https://github.com/Diodman/ZomBox) | VR-шутер. В ближнем бою удар засчитывается от замаха, а не от касания. Работал над боевой системой и взаимодействием с объектами. | Unity · C# · VR |
-| [GameJump](https://github.com/Diodman/GameJump-2.0) | 2D-платформер с движущимися и процедурно появляющимися платформами. Управление адаптировано под мобильные устройства. | Unity · C# · Input System |
+| Norma Workbench | YoloWeb |
+| :--- | :--- |
+| [![Norma Workbench: граф связанных требований](./assets/norma.svg)](https://github.com/Diodman/Norma-Workbench/blob/main/README_LOCAL.md) | [![YoloWeb: поток видео и детекция объектов](./assets/yolo.svg)](https://github.com/Diodman/YoloWeb) |
+| Поиск по структурированной модели ГОСТ и переход от требования к фрагменту источника. | YOLOv8 обрабатывает видеопоток в отдельном процессе. Веб-интерфейс показывает события с отметками времени. |
+| [Инструкция для локального запуска](https://github.com/Diodman/Norma-Workbench/blob/main/README_LOCAL.md) | [Код и запуск через Docker Compose](https://github.com/Diodman/YoloWeb) |
 
-**Связь:** [Telegram](https://t.me/Diodman)
+## Unity / GameDev
+
+| ZomBox | GameJump |
+| :--- | :--- |
+| [![ZomBox: траектория замаха в VR](./assets/zombox.svg)](https://github.com/Diodman/ZomBox) | [![GameJump: траектория прыжка между платформами](./assets/gamejump.svg)](https://github.com/Diodman/GameJump-2.0) |
+| VR-шутер на Unity. В ближнем бою удар засчитывается от замаха, а не от касания. Работал над боевой системой и взаимодействием с объектами. | 2D-платформер с движущимися и процедурно появляющимися платформами. Работал над прыжками, камерой и мобильным управлением. |
+| [Описание механик и исходники](https://github.com/Diodman/ZomBox) | [Unity-проект](https://github.com/Diodman/GameJump-2.0) |
+
+## Стек
+
+| Направление | Инструменты |
+| :--- | :--- |
+| Backend и данные | `Python` · `Flask` · `REST API` · `SQLite` · `Docker Compose` |
+| AI и обработка данных | `YOLOv8` · `OpenCV` · `Ollama` · `PySpark MLlib` |
+| Игровая разработка | `C#` · `Unity` · `Unity Input System` · `2D / 3D / VR` |
+
+**Сейчас:** работаю над визуализацией строительных нормативов и открыт к предложениям в Python/AI и Unity. [Написать в Telegram](https://t.me/Diodman).

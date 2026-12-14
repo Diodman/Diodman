@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="148" viewBox="0 0 432 148" role="img" aria-labelledby="name">
+<title id="name">Norma Workbench</title>
+<defs><linearGradient id="wash" x1="0%" x2="100%"><stop stop-color="#111e32"/><stop offset="1" stop-color="#18263e"/></linearGradient><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#76e4cf" stroke-opacity=".19"/></pattern><clipPath id="crop"><rect x="1" y="1" width="430" height="146" rx="18"/></clipPath></defs>
+<g clip-path="url(#crop)"><rect width="432" height="148" fill="url(#wash)"/><path d="M289 0h143v148H263z" fill="url(#grid)"/><path d="M260 148l30-148" stroke="#76e4cf" opacity=".21"/><path d="M296 84l36-40 44 31 25-15m-69-16 30 59m-66-19 66 19 14-28m-14 28 39 15" fill="none" stroke="#76e4cf" stroke-width="1.5" opacity=".8"/><g fill="#76e4cf"><circle cx="296" cy="84" r="4"/><circle cx="332" cy="44" r="6"/><circle cx="376" cy="75" r="5"/><circle cx="401" cy="60" r="3"/><circle cx="362" cy="103" r="6"/><circle cx="401" cy="118" r="3"/></g></g>
+<rect x="1" y="1" width="430" height="146" rx="18" fill="none" stroke="#76e4cf" stroke-opacity=".38"/>
+<text x="21" y="36" fill="#76e4cf" font-size="12" font-weight="700" letter-spacing="1.15" font-family="ui-monospace, Menlo, Consolas, monospace">01 / DATA &amp; KNOWLEDGE</text>
+<text x="20" y="81" fill="#f3f6ff" font-size="28" font-weight="700" font-family="system-ui, Segoe UI, sans-serif">Norma Workbench</text>
+<text x="21" y="113" fill="#bfcee8" font-size="14" font-family="system-ui, Segoe UI, sans-serif">JavaScript  /  JSON-LD</text>
+</svg>
