@@ -18,9 +18,9 @@
 
 | Norma Workbench | YoloWeb |
 | :--- | :--- |
-| [![Norma Workbench: граф связанных требований](./assets/norma.svg)](https://github.com/Diodman/Norma-Workbench/blob/main/README_LOCAL.md) | [![YoloWeb: поток видео и детекция объектов](./assets/yolo.svg)](https://github.com/Diodman/YoloWeb) |
+| [![Norma Workbench: граф связанных требований](./assets/norma.svg)](https://github.com/Diodman/Norma-Workbench) | [![YoloWeb: поток видео и детекция объектов](./assets/yolo.svg)](https://github.com/Diodman/YoloWeb) |
 | Поиск по структурированной модели ГОСТ и переход от требования к фрагменту источника. | YOLOv8 обрабатывает видеопоток в отдельном процессе. Веб-интерфейс показывает события с отметками времени. |
-| [Инструкция для локального запуска](https://github.com/Diodman/Norma-Workbench/blob/main/README_LOCAL.md) | [Код и запуск через Docker Compose](https://github.com/Diodman/YoloWeb) |
+| [Инструкция для локального запуска](https://github.com/Diodman/Norma-Workbench) | [Код и запуск через Docker Compose](https://github.com/Diodman/YoloWeb) |
 
 ## Unity / GameDev
 
