@@ -1,112 +1,19 @@
-<h1 align="center">Привет 👋, я Daniil</h1>
-<h3 align="center">
-Backend-разработчик · Unity / VR / AR инженер · Люблю сложные системы
-</h3>
+![Даниил · Diodman — Python, Unity и прикладной AI](./profile-banner.svg)
 
-<p align="center">
-  <em>
-    Делаю бэкенд, игры и XR-проекты · интересуюсь архитектурой, масштабированием и реальными продуктами
-  </em>
-</p>
+Магистрант по информационным системам. Работаю над Python-приложениями и игровыми прототипами на Unity. В магистратуре исследую, как визуализировать строительные нормативы, чтобы можно было найти требование и проверить, откуда оно взялось.
 
----
+### Python · AI · Данные
 
-## 🚀 Коротко обо мне
+| Проект | Что посмотреть | Стек |
+| --- | --- | --- |
+| [Norma Workbench](https://github.com/Diodman/Norma-Workbench/blob/main/README_LOCAL.md) | Интерактивный граф строительных требований. Можно найти требование, посмотреть связанные условия и открыть исходный фрагмент. | JavaScript · JSON-LD |
+| [YoloWeb](https://github.com/Diodman/YoloWeb) | Детекция объектов в видео с камеры, RTSP или из файла. Отдельный процесс обрабатывает видео, а веб-интерфейс показывает события с отметками времени. | Python · Flask · YOLOv8 · SQLite · Docker Compose |
 
-- 👨‍💻 Backend-разработчик с опытом Python / REST / БД  
-- 🎮 Unity-инженер (VR / AR / геймплей, взаимодействия, механики)  
-- 🧠 Интересуюсь **AI, нейросетями и их прикладным использованием**  
-- 🧩 Люблю архитектуру: микросервисы, состояние, очереди, масштабирование  
-- 🧑‍🏫 Тимлид команды **VirtualityLab** при институте  
+### Unity · C# · Игровые механики
 
----
+| Проект | Что посмотреть | Стек |
+| --- | --- | --- |
+| [ZomBox](https://github.com/Diodman/ZomBox) | VR-шутер. В ближнем бою удар засчитывается от замаха, а не от касания. Работал над боевой системой и взаимодействием с объектами. | Unity · C# · VR |
+| [GameJump](https://github.com/Diodman/GameJump-2.0) | 2D-платформер с движущимися и процедурно появляющимися платформами. Управление адаптировано под мобильные устройства. | Unity · C# · Input System |
 
-## 💡 Проекты и опыт
-
-### 🧠 **Toldan**
-> AR-приложение для примерки одежды через камеру  
-**Стек:** React Native · AR · Mobile  
-- Работа с камерой и AR-логикой  
-- Архитектура клиентского приложения  
-- Фокус на реальном пользовательском сценарии
-
-### 🎮 **VR Camp Hackathon**
-> Командная разработка VR-шутера  
-- Проектирование игровых механик  
-- Система взаимодействия в VR  
-- Работа в команде под дедлайны
-
----
-
-## 📚 Сейчас изучаю
-
-- ⚙️ Микросервисную архитектуру  
-- 🐘 PostgreSQL (оптимизация, связи, индексы)  
-- 🌐 REST API, масштабирование backend  
-- 🔄 Redis, очереди, кэширование  
-
----
-
-## 🧰 Технологический стек
-
-### Backend / Systems
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40"/>
-</p>
-
-### GameDev / XR
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40"/>
-</p>
-
-### Languages
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-</p>
-
----
-
-## 📫 Связь со мной
-
-<p align="left">
-  <a href="https://t.me/Diodman">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
-  </a>
-  <a href="https://vk.com/tdaniilandreevich" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/40/ffffff/vk-com.png" alt="vk" />
-  </a>
-  <a href="mailto:daniil.11022004@mail.ru" target="_blank">
-    <img src="https://img.icons8.com/ios-filled/40/ffffff/email-open.png" alt="mail" />
-  </a>
-  <a href="https://hh.ru/resume/d8718bcfff0e76415c0039ed1f44567666535a">
-    <img src="https://img.shields.io/badge/Resume-hh.ru-blue?style=for-the-badge"/>
-  </a>
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Diodman&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 🏆 GitHub Трофеи:
-[![trophy](https://github-profile-trophy.vercel.app/?username=Diodman&theme=onedark&column=4)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
-### 📊 Статистика:
-
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Diodman&layout=compact&hide=css,html&theme=tokyonight) | ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Diodman&show_icons=true&theme=tokyonight) |
-|:--:|:--:|
-
-
+**Связь:** [Telegram](https://t.me/Diodman)
